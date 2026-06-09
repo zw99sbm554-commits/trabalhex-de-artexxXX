@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História da Dança Urbana</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+       
+        body {
+            /* Cores menos vivas e mais foscas/escuras */
+            background: linear-gradient(135deg, #4A154B, #8A2B6F, #2A687A, #8A8340);
+            background-size: 400% 400%;
+            animation: trapGradient 18s ease infinite;
+            color: #e0e0e0;
+            overflow-y: scroll;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        @keyframes trapGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+        .conteudo {
+            max-width: 800px; /* Reduzido para melhor leitura */
+            background: rgba(15, 15, 15, 0.85); /* Fundo um pouco mais escuro e opaco */
+            padding: 45px 40px;
+            border-radius: 20px;
+            border: 2px solid #2A687A; /* Neon suavizado */
+            box-shadow: 0 0 40px rgba(138, 43, 111, 0.5); /* Sombra bem menos intensa */
+        }
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 2.3rem; /* Tamanho reduzido */
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #4cd3e3; /* Azul menos estourado */
+            text-shadow: 0 0 15px rgba(138, 43, 111, 0.7);
+            font-weight: 800;
+        }
+        p {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem; /* Tamanho reduzido (mais padrão e confortável) */
+            line-height: 1.7;
+            text-align: justify;
+            font-weight: 600; /* Negrito mantido, mas levemente ajustado para o tamanho menor */
+            color: #e5e5e5;
+            letter-spacing: 0.5px;
+        }
+
+        /* Intro Screen */
+        #intro {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: #0a0a0a;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            cursor: pointer;
+        }
+        #intro img {
+            max-width: 80%;
+            max-height: 65vh;
+            border-radius: 15px;
+            box-shadow: 0 0 40px rgba(138, 43, 111, 0.5);
+        }
+        #intro h2 {
+            font-family: 'Syne', sans-serif;
+            margin-top: 25px;
+            font-size: 2.2rem; /* Tamanho reduzido */
+            color: #4cd3e3;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+            font-weight: 800;
+        }
+    </style>
+    <script>
+        function startPresentation() {
+            document.getElementById('intro').style.display = 'none';
+        }
+    </script>
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro" onclick="startPresentation()">
+        <img src="attachments/IMG_0731.jpeg" alt="Coração Dança Urbana">
+        <h2>CLICK PARA ENTRAR</h2>
+    </div>
+
+    <section>
+        <div class="conteudo">
+            <h1>1. A Origem das Danças Urbanas</h1>
+            <p>A Dança Urbana, conhecida mundialmente como Street Dance, nasceu nas ruas dos Estados Unidos na década de 1970. Ela surgiu como uma forma de expressão cultural dos jovens, misturando movimentos rápidos, improvisação e muita atitude ao som da música Hip Hop e Funk Americano antigo.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="conteudo">
+            <h1>2. Os Estilos Clássicos</h1>
+            <p>O movimento é gigante e engloba estilos icônicos como o Breaking (com seus passos acrobáticos no chão), o Popping (movimentos de impacto que parecem robôs) e o Locking (passos rápidos de braço e travadas coreografadas). Cada estilo tem sua própria identidade e técnica.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="conteudo">
+            <h1>3. A Evolução: Hip Hop Comercial</h1>
+            <p>Nos anos 1990 e 2000, a dança de rua saiu das calçadas e invadiu os videoclipes de grandes artistas globais. Essa transformação gerou as coreografias comerciais que vemos hoje em grandes shows, misturando a essência da rua com técnicas de estúdio e sincronia perfeita.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="conteudo">
+            <h1>4. O Fenômeno das Redes Sociais</h1>
+            <p>Hoje em dia, os estilos urbanos ganharam uma nova força com o TikTok e o Instagram. Passos rápidos de pé (Footwork), desafios de coordenação e as famosas "Trends" de dança conectam milhões de jovens pelo mundo, mostrando que a rua agora também é digital.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="conteudo">
+            <h1>5. O Legado da Dança</h1>
+            <p>Mais do que apenas passos bonitos, as Danças Urbanas representam liberdade, comunidade e superação para a nova geração. É um espaço onde os jovens expressam seus sentimentos, criam laços e mostram sua identidade através da arte do movimento.</p>
+        </div>
+    </section>
+</body>
+</html>
